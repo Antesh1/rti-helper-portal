@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RTI Format Generator — RTI Helper Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f2537'/%3E%3Crect y='28' width='32' height='4' fill='%23c85a17'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='13' fill='%23ffffff'%3ERTI%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Generate legally formatted RTI applications under Section 6(1) of the RTI Act, 2005 in English or Hindi. Copy, download, or print instantly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="./generator.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-en="Skip to main content" data-hi="मुख्य सामग्री पर जाएं">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../home/index.html" class="brand" aria-label="RTI Helper Portal Home">
+        <span class="brand-mark">RTI</span>
+        <span>
+          RTI Helper Portal
+          <span class="brand-sub" data-en="Right to Information Act, 2005" data-hi="सूचना का अधिकार अधिनियम, 2005">Right to Information Act, 2005</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="../home/index.html" class="nav-link" data-en="Home" data-hi="होम">Home</a>
+        <a href="./index.html" class="nav-link active" data-en="RTI Format Generator" data-hi="RTI फॉर्मेट जनरेटर">RTI Format Generator</a>
+        <a href="../contact/index.html" class="nav-link" data-en="Contact" data-hi="संपर्क करें">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिं</button>
+        </div>
+        <button type="button" id="menuToggleBtn" class="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="nav-mobile" aria-label="Mobile Navigation">
+      <ul class="nav-mobile-list">
+        <li><a href="../home/index.html" class="nav-link" data-en="Home" data-hi="होम">Home</a></li>
+        <li><a href="./index.html" class="nav-link active" data-en="RTI Format Generator" data-hi="RTI फॉर्मेट जनरेटर">RTI Format Generator</a></li>
+        <li><a href="../contact/index.html" class="nav-link" data-en="Contact" data-hi="संपर्क करें">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <p class="section-eyebrow" data-en="Section 6(1) Application Builder" data-hi="धारा 6(1) आवेदन निर्माता">Section 6(1) Application Builder</p>
+        <h1 class="page-banner-title" data-en="RTI Format Generator" data-hi="RTI फॉर्मेट जनरेटर">RTI Format Generator</h1>
+        <p class="page-banner-desc" data-en="Fill in the details below to generate a ready-to-submit RTI application in English or Hindi. Nothing is uploaded—everything stays in your browser." data-hi="अंग्रेजी या हिंदी में RTI आवेदन तैयार करने के लिए नीचे विवरण भरें। आपका डेटा पूरी तरह आपके ब्राउज़र में सुरक्षित रहता है।">Fill in the details below to generate a ready-to-submit RTI application in English or Hindi. Nothing is uploaded—everything stays in your browser.</p>
+      </div>
+    </section>
+
+    <section class="generator-section">
+      <div class="container generator-layout">
+        <!-- Left Column: Input Form -->
+        <div class="card form-column">
+          <h2 class="form-panel-title" data-en="1. Choose Template & Letter Language" data-hi="1. टेम्पलेट और आवेदन की भाषा चुनें">1. Choose Template &amp; Letter Language</h2>
+
+          <div class="template-bar" role="group" aria-label="Quick Templates">
+            <button type="button" class="chip-btn active" data-template="blank" data-en="Blank Form" data-hi="खाली फॉर्म">Blank Form</button>
+            <button type="button" class="chip-btn" data-template="civic" data-en="Road / Civic Work" data-hi="सड़क / नगर कार्य">Road / Civic Work</button>
+            <button type="button" class="chip-btn" data-template="delay" data-en="Delayed Application" data-hi="लंबित आवेदन">Delayed Application</button>
+            <button type="button" class="chip-btn" data-template="exam" data-en="Exam Answer Sheet" data-hi="परीक्षा उत्तर पुस्तिका">Exam Answer Sheet</button>
+          </div>
+
+          <form id="rtiForm" novalidate>
+            <div class="form-group">
+              <label for="letterLang" class="form-label" data-en="Generated Letter Language" data-hi="आवेदन पत्र की भाषा">Generated Letter Language</label>
+              <select id="letterLang" class="form-control">
+                <option value="en">English (RTI Act, 2005 Format)</option>
+                <option value="hi">हिन्दी (सूचना का अधिकार प्रारूप)</option>
+              </select>
+            </div>
+
+            <h2 class="form-panel-title" data-en="2. Applicant Details" data-hi="2. आवेदक का विवरण">2. Applicant Details</h2>
+
+            <div class="form-group">
+              <label for="applicantName" class="form-label">
+                <span data-en="Full Name" data-hi="पूरा नाम">Full Name</span> <span class="req">*</span>
+              </label>
+              <input type="text" id="applicantName" class="form-control" placeholder="e.g., Rahul Sharma" data-ph-en="e.g., Rahul Sharma" data-ph-hi="जैसे: राहुल शर्मा" />
+            </div>
+
+            <div class="form-group">
+              <label for="applicantAddress" class="form-label">
+                <span data-en="Postal Address (with PIN Code)" data-hi="डाक पता (पिन कोड सहित)">Postal Address (with PIN Code)</span> <span class="req">*</span>
+              </label>
+              <textarea id="applicantAddress" class="form-control" rows="2" placeholder="House No., Street, City, State - PIN Code" data-ph-en="House No., Street, City, State - PIN Code" data-ph-hi="मकान नं., गली, शहर, राज्य - पिन कोड"></textarea>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="applicantPhone" class="form-label" data-en="Mobile Number (Optional)" data-hi="मोबाइल नंबर (वैकल्पिक)">Mobile Number (Optional)</label>
+                <input type="tel" id="applicantPhone" class="form-control" placeholder="e.g., 9876543210" />
+              </div>
+              <div class="form-group">
+                <label for="applicantEmail" class="form-label" data-en="Email (Optional)" data-hi="ईमेल (वैकल्पिक)">Email (Optional)</label>
+                <input type="email" id="applicantEmail" class="form-control" placeholder="e.g., rahul@example.com" />
+              </div>
+            </div>
+
+            <h2 class="form-panel-title" data-en="3. Public Information Officer (PIO) Details" data-hi="3. जन सूचना अधिकारी (PIO) का विवरण">3. Public Information Officer (PIO) Details</h2>
+
+            <div class="form-group">
+              <label for="pioDept" class="form-label">
+                <span data-en="Department / Public Authority" data-hi="विभाग / कार्यालय का नाम">Department / Public Authority</span> <span class="req">*</span>
+              </label>
+              <input type="text" id="pioDept" class="form-control" placeholder="e.g., Municipal Corporation / Ministry of Education" data-ph-en="e.g., Municipal Corporation / Ministry of Education" data-ph-hi="जैसे: नगर निगम / शिक्षा मंत्रालय" />
+            </div>
+
+            <div class="form-group">
+              <label for="pioAddress" class="form-label" data-en="PIO Office Address" data-hi="PIO कार्यालय का पता">PIO Office Address</label>
+              <textarea id="pioAddress" class="form-control" rows="2" placeholder="Office Building, City, State - PIN Code" data-ph-en="Office Building, City, State - PIN Code" data-ph-hi="कार्यालय भवन, शहर, राज्य - पिन कोड"></textarea>
+            </div>
+
+            <h2 class="form-panel-title" data-en="4. Information Requested" data-hi="4. मांगी गई सूचना का विवरण">4. Information Requested</h2>
+
+            <div class="form-group">
+              <label for="rtiSubject" class="form-label" data-en="Subject Line" data-hi="विषय">Subject Line</label>
+              <input type="text" id="rtiSubject" class="form-control" placeholder="Brief summary of the information sought" data-ph-en="Brief summary of the information sought" data-ph-hi="मांगी गई सूचना का संक्षिप्त विषय" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-en="Specific Questions (Point-wise)" data-hi="स्पष्ट प्रश्न (बिंदुवार)">Specific Questions (Point-wise)</label>
+              <div id="questionsContainer" class="questions-list"></div>
+              <button type="button" id="addQuestionBtn" class="btn btn-outline btn-sm" data-en="+ Add Another Question" data-hi="+ एक और प्रश्न जोड़ें">+ Add Another Question</button>
+            </div>
+
+            <h2 class="form-panel-title" data-en="5. Application Fee (₹10)" data-hi="5. आवेदन शुल्क (₹10)">5. Application Fee (₹10)</h2>
+
+            <div class="fee-toggle-group" role="radiogroup" aria-label="Application Fee Mode">
+              <label class="radio-option">
+                <input type="radio" name="feeType" value="ipo" checked />
+                <span data-en="IPO / Stamp (₹10)" data-hi="IPO / स्टाम्प (₹10)">IPO / Stamp (₹10)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="feeType" value="online" />
+                <span data-en="Online Portal (₹10)" data-hi="ऑनलाइन पोर्टल (₹10)">Online Portal (₹10)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="feeType" value="bpl" />
+                <span data-en="BPL Exempted (₹0)" data-hi="BPL छूट (₹0)">BPL Exempted (₹0)</span>
+              </label>
+            </div>
+
+            <div id="feeRefGroup" class="form-group">
+              <label for="feeRefInput" id="feeRefLabel" class="form-label">IPO / Stamp Number (Optional)</label>
+              <input type="text" id="feeRefInput" class="form-control" placeholder="e.g., 45F 123456" />
+            </div>
+
+            <button type="button" id="resetFormBtn" class="btn btn-outline btn-sm" data-en="Reset Form" data-hi="फॉर्म रीसेट करें">Reset Form</button>
+          </form>
+        </div>
+
+        <!-- Right Column: Live Preview -->
+        <div class="preview-sticky">
+          <div class="preview-toolbar no-print">
+            <h2 style="font-size: 1.05rem; color: var(--bg-navy);" data-en="Live RTI Letter Preview" data-hi="लाइव RTI पत्र पूर्वावलोकन">Live RTI Letter Preview</h2>
+            <div class="preview-actions">
+              <button type="button" id="copyLetterBtn" class="btn btn-primary btn-sm" data-en="Copy Text" data-hi="कॉपी करें">Copy Text</button>
+              <button type="button" id="downloadLetterBtn" class="btn btn-secondary btn-sm" data-en="Download .txt" data-hi="डाउनलोड .txt">Download .txt</button>
+              <button type="button" id="printLetterBtn" class="btn btn-outline btn-sm" data-en="Print / PDF" data-hi="प्रिंट / PDF">Print / PDF</button>
+            </div>
+          </div>
+
+          <div id="letterPreview" class="letter-paper" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">RTI Helper Portal</div>
+          <p class="footer-text" data-en="An open-source civic utility helping Indian citizens draft clear, structured Right to Information applications." data-hi="भारतीय नागरिकों को स्पष्ट और सही सूचना का अधिकार (RTI) आवेदन तैयार करने में मदद करने वाला एक ओपन-सोर्स पोर्टल।">An open-source civic utility helping Indian citizens draft clear, structured Right to Information applications.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-en="Pages" data-hi="पेज">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="../home/index.html" data-en="Home" data-hi="होम">Home</a></li>
+            <li><a href="./index.html" data-en="RTI Format Generator" data-hi="RTI फॉर्मेट जनरेटर">RTI Format Generator</a></li>
+            <li><a href="../contact/index.html" data-en="Contact" data-hi="संपर्क करें">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-en="Official Resources" data-hi="आधिकारिक लिंक">Official Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://rtionline.gov.in/" target="_blank" rel="noopener noreferrer">RTI Online (Govt. of India)</a></li>
+            <li><a href="https://cic.gov.in/" target="_blank" rel="noopener noreferrer">Central Information Commission</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 RTI Helper Portal</span>
+        <span data-en="Built for citizen transparency & accessibility." data-hi="नागरिक पारदर्शिता और सुगमता के लिए निर्मित।">Built for citizen transparency &amp; accessibility.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="./generator.js"></script>
+</body>
+</html>

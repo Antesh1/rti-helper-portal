@@ -1,0 +1,236 @@
+/* ==========================================================================
+   RTI Format Generator Page Styles
+   ========================================================================== */
+
+.page-banner {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-light);
+  padding: 36px 0 28px;
+}
+
+.page-banner-title {
+  font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+  color: var(--bg-navy);
+  letter-spacing: -0.025em;
+  margin-bottom: 8px;
+}
+
+.page-banner-desc {
+  color: var(--text-secondary);
+  max-width: 660px;
+}
+
+.generator-section {
+  padding: 36px 0 64px;
+}
+
+.generator-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.form-panel-title {
+  font-size: 1.15rem;
+  color: var(--bg-navy);
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.template-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.chip-btn {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-medium);
+  background: var(--bg-page);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.chip-btn:hover {
+  border-color: var(--bg-navy);
+  color: var(--bg-navy);
+}
+
+.chip-btn.active {
+  background: var(--bg-navy);
+  color: #fff;
+  border-color: var(--bg-navy);
+}
+
+.questions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.question-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.question-num {
+  min-width: 28px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: var(--bg-navy);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.question-row textarea {
+  min-height: 68px;
+}
+
+.remove-q-btn {
+  min-width: 38px;
+  height: 44px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  color: #b91c1c;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  transition: background-color var(--transition);
+}
+
+.remove-q-btn:hover {
+  background: #fef2f2;
+}
+
+.fee-toggle-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.radio-option input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-primary);
+}
+
+/* Preview Panel */
+.preview-sticky {
+  position: sticky;
+  top: calc(var(--header-height) + 20px);
+}
+
+.preview-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.letter-paper {
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #111827;
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: 460px;
+}
+
+@media (max-width: 960px) {
+  .generator-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .letter-paper {
+    padding: 20px 16px;
+    font-size: 0.92rem;
+  }
+
+  .preview-actions {
+    width: 100%;
+  }
+
+  .preview-actions .btn {
+    flex: 1;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .page-banner,
+  .form-column {
+    display: none !important;
+  }
+
+  .generator-section {
+    padding: 0;
+  }
+
+  .generator-layout {
+    display: block;
+  }
+
+  .letter-paper {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    font-size: 12pt;
+  }
+}
